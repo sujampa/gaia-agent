@@ -1,0 +1,5 @@
+smolagents[toolkit,openai]==1.26.1
+pandas
+openpyxl
+requests
+youtube-transcript-api
